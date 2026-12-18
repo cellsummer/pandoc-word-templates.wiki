@@ -18,6 +18,8 @@ templates/build_reference.py       builds all eight templates from one script
 scripts/autofit_tables.py          sets converted tables to AutoFit Window
 templates/*-reference.docx         built Pandoc reference documents
 docs/preview/                      rendered preview PNGs
+docs/wiki/                         source pages synced to the GitHub Wiki
+.github/workflows/sync-wiki.yml    pushes docs/wiki/ to the Wiki on main pushes
 test/sample.md                     specimen Markdown covering all supported elements
 preview/                           initial HTML style proposals
 ```
